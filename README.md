@@ -8,7 +8,7 @@ An enterprise-grade **Employee Management System (EMS)** re-architected from a t
 
 | Component | Platform | Live URL | Status |
 | :--- | :---: | :--- | :---: |
-| **Frontend Application** | **Vercel** | `<your-vercel-app-url>` | ![Vercel](https://img.shields.io/badge/Vercel-Ready-success?style=flat&logo=vercel) |
+| **Frontend Application** | **Vercel** | [https://fullstack-ems-nuu3.vercel.app/login](https://fullstack-ems-nuu3.vercel.app/login) | ![Vercel](https://img.shields.io/badge/Vercel-Live-success?style=flat&logo=vercel) |
 | **Backend API Gateway** | **Render** | `<your-render-service-url>` | ![Render](https://img.shields.io/badge/Render-Ready-success?style=flat&logo=render) |
 
 ---
