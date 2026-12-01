@@ -231,7 +231,7 @@ npm run docker:down
 #### 3. Employee Details & Management Modal
 * **What you see**: An interactive modal opened upon clicking any employee card, showcasing contact details, department, status badge, compensation structure (Basic, Allowances, Deductions, Net Monthly), biography notes, and action buttons (`Delete Employee`, `Edit Employee`).
 * **Under the Hood**: Fetches enriched profile and compensation details on demand, enabling seamless HR operations.
-![Employee Detail Modal](docs/screenshots/employee-details-modal.png)
+![Employee Detail Modal](docs/screenshots/employee-detail-modal.png)
 
 #### 4. Company-Wide Leave Management (API Composition)
 * **What you see**: Company-wide leave applications table with real-time employee search, status filter (`Approved`, `Pending`, `Rejected`), and review actions.
