@@ -129,7 +129,7 @@ The system was decomposed into **6 independent domain microservices**, a dedicat
 
 | Role | Portal Path | Email Address | Default Password | Permissions & Features |
 | :--- | :--- | :--- | :--- | :--- |
-| **Admin** | `/login/admin` | `ADMIN_EMAIL` from `.env` (default: `admin@example.com`) | `admin123` | Full administrative control: Employee directory, leave approvals, payroll, analytics |
+| **Admin** | [Admin Login](https://fullstack-ems-nuu3.vercel.app/login/admin) | `ADMIN_EMAIL` from `.env` (default: `admin@example.com`) | `admin123` | Full administrative control: Employee directory, leave approvals, payroll, analytics |
 | **Employee** | `/login/employee` | Created by Admin in Employee Directory | Set by Admin | Employee portal: Daily check-in/clock-in, leave application, view payslips, AI chatbot |
 
 ---
