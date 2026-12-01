@@ -124,7 +124,7 @@ The system was decomposed into **6 independent domain microservices**, a dedicat
 
 ### 🌐 Local & Production Portals
 * **Login Portal**: [https://fullstack-ems-nuu3.vercel.app/login](https://fullstack-ems-nuu3.vercel.app/login)
-* **Admin Portal**: `/login/admin` (e.g., `http://localhost:5173/login/admin`)
+* **Admin Portal**: [https://fullstack-ems-nuu3.vercel.app/login/admin](https://fullstack-ems-nuu3.vercel.app/login/admin) (local: `http://localhost:5173/login/admin`)
 * **Employee Portal**: `/login/employee` (e.g., `http://localhost:5173/login/employee`)
 
 | Role | Portal Path | Email Address | Default Password | Permissions & Features |
