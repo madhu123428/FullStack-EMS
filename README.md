@@ -352,7 +352,7 @@ The backend runs all distributed microservices orchestrated behind the unified A
 5. Click **Deploy**.
 6. Vercel deploys the application live at:
    ```text
-   https://<your-frontend-app>.vercel.app
+   https://fullstack-ems-nuu3.vercel.app/login
    ```
    with single-page routing rewrites enabled via [client/vercel.json](client/vercel.json).
 
